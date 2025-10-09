@@ -1,0 +1,1 @@
+{"version":3,"file":"rectangle.d.ts","sourceRoot":"","sources":["../src/rectangle.ts"],"names":[],"mappings":"AAAA,cAAM,SAAS;IACX,OAAO,CAAC,KAAK,CAAS;IACtB,OAAO,CAAC,MAAM,CAAS;gBACX,GAAG,GAAG,MAAQ,EAAE,GAAG,GAAE,MAAQ;IAKlC,OAAO,IAAI,MAAM;IAGjB,YAAY,IAAI,MAAM;IAGtB,WAAW,IAAI,MAAM;CAK/B;AACD,QAAA,IAAI,KAAK,WAAuB,CAAC"}
